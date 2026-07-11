@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# MLflow local store
+mlruns/
+mlartifacts/
+mlflow.db
+
+# local tool/session config
+.claude/

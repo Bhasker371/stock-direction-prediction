@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+requests
+joblib
+mlflow
+dagshub
+streamlit
+plotly
